@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Alt↑",
+  "version": "1.0.0",
+  "description": "Press Alt + Up to navigate one URL path level upward.",
+  "content_scripts": [
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ]
+}
