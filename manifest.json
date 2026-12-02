@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "Alt↑",
+  "name": "Altward",
   "version": "1.0.0",
   "description": "Press Alt + Up to navigate one URL path level upward.",
   "content_scripts": [
