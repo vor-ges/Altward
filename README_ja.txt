@@ -1,4 +1,4 @@
-Alt↑
+Altward
 ==========================
 
 概要
@@ -34,7 +34,7 @@ https://example.com/category/item/detail
 2. Chromeで chrome://extensions/ を開きます。
 3. 右上の「デベロッパー モード」を有効にします。
 4. 「パッケージ化されていない拡張機能を読み込む」を押します。
-5. 展開したフォルダー「alt-up-parent-extension」を選択します。
+5. 展開したフォルダー「Altward」を選択します。
 
 注意
 ----
